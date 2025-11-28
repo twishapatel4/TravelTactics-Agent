@@ -1,5 +1,5 @@
 import asyncio
-from agent_manager import delegate_task
+from agent import delegate_task
 
 async def main():
     task = "Analyze this data"

@@ -26,3 +26,5 @@ def create_agent() -> LlmAgent:
         """,
         tools=[search_flights]
     )
+
+print("Flight Agent initialized successfully!")

@@ -18,3 +18,5 @@ def create_agent() -> LlmAgent:
         """,
         tools=[search_hotels],
     )
+    
+print("Hotel Agent initialized successfully!")

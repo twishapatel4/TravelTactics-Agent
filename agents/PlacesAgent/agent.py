@@ -57,7 +57,7 @@ def create_place_agent() -> LlmAgent:
     )
 
 root_agent=create_place_agent()
-print("Agent initialized successfully!")
+print("Places Agent initialized successfully!")
 
-itinerary = root_agent.tools[0]("Delhi", 10)  
-print(itinerary)
+# itinerary = root_agent.tools[0]("Delhi", 10)  
+# print(itinerary)

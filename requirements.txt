@@ -4,3 +4,4 @@ fastapi
 uvicorn
 httpx
 a2a-sdk
+mcp-notion
