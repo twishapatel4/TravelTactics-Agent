@@ -1,0 +1,6 @@
+google-adk>=1.18.0
+requests
+fastapi
+uvicorn
+httpx
+a2a-sdk

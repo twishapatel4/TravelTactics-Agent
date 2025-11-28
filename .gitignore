@@ -1,0 +1,93 @@
+# -----------------------------
+# Python Cache & Bytecode
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -----------------------------
+# Virtual Environments
+# -----------------------------
+venv/
+.venv/
+env/
+.env/
+multiagent-env/
+multiagent-env*/ 
+*env/
+
+# VSCode .python environment folders
+.python/
+
+# -----------------------------
+# FastAPI / Uvicorn / ADK / A2A Logs
+# -----------------------------
+logs/
+*.log
+*.out
+*.err
+
+# ADK agent logs
+agent_logs/
+agents_log/
+*.tmp
+
+# -----------------------------
+# MCP / Agent artifacts
+# -----------------------------
+artifacts/
+sessions/
+memory/
+
+# -----------------------------
+# Build / Packaging
+# -----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -----------------------------
+# OS / Editor Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# IDE / Editor folders
+# -----------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# -----------------------------
+# Environment Variable Files
+# -----------------------------
+.env
+*.env
+.env.local
+.env.*.local
+
+# -----------------------------
+# Python project configs (optional)
+# -----------------------------
+pytest_cache/
+pip-wheel-metadata/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# -----------------------------
+# UV Specific
+# -----------------------------
+.uv/
+uv.lock
+
+# -----------------------------
+# Node (if MCP host frontend uses it)
+# -----------------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+
